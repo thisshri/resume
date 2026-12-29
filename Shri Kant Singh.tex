@@ -1,5 +1,5 @@
 \documentclass[11pt, a4paper]{article}
-\usepackage[total={7in, 10in}]{geometry}
+\usepackage[total={7in, 11in}]{geometry}
 \usepackage{fullwidth}
 \usepackage{hyperref}
 \usepackage{tabularx}
@@ -8,7 +8,12 @@
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage{mathpazo}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\usepackage{charter}
+\usepackage{enumitem}
+\linespread{1.03}
+\setlist[itemize]{itemsep=2pt, topsep=4pt, parsep=0pt, leftmargin=1.5em}
 
 
 \hypersetup{
@@ -18,6 +23,8 @@
 }
 
 \graphicspath{ {./asserts/logo/} }
+
+\pagestyle{empty}
 
 \begin{document}
 
@@ -47,66 +54,40 @@
     \newline
 \setlength\tabcolsep{0pt}
 \begin{tabularx}{\textwidth}{X r}
-    \large{\textbf{2.) Str8bat}} & Bangalore, India\\
-    \textit{Senior Software Engineer} & \textit {Sept, 2020 - Dec, 2026}\\
+    \large{\textbf{Str8bat}} & Bangalore, India\\
+    \textit{Senior Software Engineer} & \textit {Sep 2020 - Dec 2026}\\
 \end{tabularx}
 
 \vspace{10pt}
 
-\textbf{Overview:} Responsible for backend engineering for an IoT-based cricket analytics platform, designing and maintaining production systems for player management, sensor data workflows, subscription handling, and AI-driven cricket shot analysis. Led reliability, scaling, and infrastructure improvements while mentoring junior engineers and collaborating with the CEO on product and system design. \\[2mm]
-
-\textbf{Key Contributions:}
+I owned the backend of a cricket analytics platform that uses IoT sensors, from design to production.
 \begin{itemize}
-    \setlength{\itemsep}{0pt}
-    \item Designed and built the core backend covering authentication, player management, sessions, subscriptions, and sensor data workflows.
-    \item Developed AI integrations and pipelines powering cricket shot analysis.
-    \item Built \textbf{GetBetter}, a coaching session booking platform (Razorpay, Stripe).
-    \item Created internal Admin Dashboard for operations, support, and stakeholders.
-    \item \textbf{Reliability, Scaling \& Infrastructure:} Resolved PostgreSQL connection exhaustion outages; implemented connection pooling, memory monitoring, indexing, dead-session cleanup, and query optimizations. Built Docker-based deployment flows, automated frontend deployments, integrated AWS services (EC2, RDS, SQS, CloudWatch), and added Sentry for production visibility.
-    \item \textbf{Leadership:} Mentored interns and junior engineers; led code reviews and design discussions; collaborated with CEO on product and system design.
+    \item Designed and built the core backend: login, player management, sessions, subscriptions and the sensor data workflows.
+    \item Built AI pipelines for shot and session analysis using LangChain.
+    \item Fixed PostgreSQL outages caused by running out of connections, using connection pooling and cleanup of dead sessions. Also added memory monitoring, indexes and faster queries.
+    \item Set up Docker deployments, automated frontend releases, AWS services (EC2, RDS, SQS, CloudWatch) and Sentry for tracking errors in production.
+    \item Built \textbf{GetBetter}, a platform to book coaching sessions, with Razorpay and Stripe payments.
+    \item Built the admin dashboard used by operations, support and stakeholders.
+    \item Worked with the CEO on product and system design, led code reviews and mentored junior engineers.
 \end{itemize}
 
-\textbf{Tech:} Node.js, FastAPI, Django, React, Redux, PostgreSQL, Knex, LangChain, LLMs, RAG pipelines, Vector Databases, AWS (EC2, RDS, SQS), Docker, CloudWatch, Sentry
+\textbf{Tech:} Node.js, FastAPI, Django, React, Redux, PostgreSQL, Knex, LangChain, LLMs, RAG pipelines, pgvector, AWS (EC2, RDS, SQS), Docker, CloudWatch, Sentry
 
 \vspace{20pt}
 
     \begin{tabularx}{\textwidth}{X r}
-        \large{\textbf{1.) Delinno}} & Gurgaon, India\\
-        \textit{Software Developer}  & \textit {Feb, 2019 - May, 2020}\\
+        \large{\textbf{Delinno}} & Gurgaon, India\\
+        \textit{Software Developer}  & \textit {Feb 2019 - May 2020}\\
     \end{tabularx}
 \end{flushleft}
-\begin{flushleft}
 \begin{itemize}
-    \item {\bf{Digital CSR Platform}}
-    \newline
-    \textbf{Responsibilities:} Add new features, fix bugs, refactor existing code to improve code quality, and refactor mobile app UI by removing antd mobile and using antd so that it looks good on the desktop as well as on mobile platforms.
-    \newline
-    \textbf{Tech}: Node, Express, React, AntDesign, Less, Redux Loop, PostgreSQL, Knex.
-
-    \item \textbf{Online Fitness Course Platform}
-    \newline
-    \textbf{Responsibilities:} Started the project from scratch, Led a team of 3, flesh out tasks/features for the team members, review code to maintain consistency, and quality code.
-    \newline
-    \textbf{Tech}: Python, Django, React, MaterialUI, Redux Loop.
-
-    \item \textbf{Online Survey Platform}
-    \newline
-    \textbf{Responsibilities:} I was a part of a small team and worked on to bump up the React version of the existing custom component library which was used for admin and user app, Porting survey dashboard app from Backbone to React.
-    \newline
-    \textbf{Tech}: Python, Django, React, Backbone, Redux Loop.
-
-    \item \textbf{Gym CRM}
-    \newline
-    \textbf{Responsibilities:} Enforce Eslint in the project, GitLabs CI Setup, fix bugs, write API tests, and add new features requested by the client.
-    \newline
-    \textbf{Tech}: Python, Django, React, AntDesign, Redux Thunk.
-    \newline
+    \item Started an online fitness course platform from scratch and led a team of 3. Planned their tasks and reviewed their code.
+    \item Added features and fixed bugs on a CSR platform, and reworked its UI to look good on both desktop and mobile.
+    \item Upgraded React in a shared component library and moved a survey dashboard from Backbone to React.
+    \item On a gym CRM, set up ESLint and GitLab CI, wrote API tests and added features the client asked for.
 \end{itemize}
 
-\end{flushleft}
-
-\textbf{Tech:} Node.js, Django, React, Ant Design, Redux, PostgreSQL.
-
+\noindent\textbf{Tech:} Python, Django, Node.js, Express, React, Redux, Backbone, Ant Design, Material UI, Less, PostgreSQL, Knex
 
 \begin{flushleft}
     \uline{\textsc{\large{\textbf{Skills}}}\hfill}
@@ -116,7 +97,7 @@
     \textbf{Frontend:} React, Redux, HTML, CSS \\
     \textbf{Backend:} Node.js, FastAPI, Django \\
     \textbf{Database:} PostgreSQL, Knex.js \\
-    \textbf{AI/ML Tools:} LangChain, LLMs, RAG (Retrieval-Augmented Generation) pipelines \\
+    \textbf{AI/ML:} LLMs, LangChain, RAG (Retrieval-Augmented Generation), Vector Databases (pgvector), Prompt Engineering, Custom Agent Skills\\
     \textbf{DevOps/Infra:} Docker, AWS EC2/RDS/SQS, CI/CD \\
     \textbf{Tools:} Git, Vim \\
 \end{flushleft}
@@ -128,7 +109,7 @@
     \setlength\tabcolsep{0pt}
     \begin{tabularx}{\textwidth}{X r}
         \large{\textbf{SGTB Khalsa College, University of Delhi}} & Delhi, India \\
-        \textit{B.Tech in Computer Science} & \textit{Aug, 2013 - Aug, 2017} \\
+        \textit{B.Tech in Computer Science} & \textit{Aug 2013 - Aug 2017} \\
     \end{tabularx}
     \newline
 \end{flushleft}
